@@ -2,6 +2,7 @@
 
 import { SEO } from "astro-seo"
 import Cursor from "../components/Cursor.astro";
+import MovedBanner from "../components/MovedBanner.astro";
 
 export interface Props {
 	title: string;
@@ -52,6 +53,7 @@ const { title, description, image } = Astro.props;
 	</head>
 	<body id="body" class={"bg-beige"} style={{ background: "#F2EDE3" }}>
 		<Cursor />
+		<MovedBanner />
 		<main><slot /></main>
 		<footer class={"p-10 gap-3 text-center flex flex-col"}>
 			<p class="font-bold">&copy; Savičs</p>
